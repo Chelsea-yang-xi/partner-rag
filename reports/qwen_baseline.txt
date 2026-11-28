@@ -1,0 +1,40 @@
+Loading model: Qwen/Qwen2.5-0.5B-Instruct
+Device: mps
+
+TOKENIZATION
+Original text: How much quarterly rebate do distributors receive?
+Token count: 8
+Token IDs: [4340, 1753, 50434, 89946, 653, 55594, 5258, 30]
+Tokens: ['How', 'Ġmuch', 'Ġquarterly', 'Ġrebate', 'Ġdo', 'Ġdistributors', 'Ġreceive', '?']
+
+============================================================
+QUESTION: How much quarterly rebate do distributors receive?
+RETRIEVED SECTION: Rebate Policy
+RETRIEVAL SCORE: 6
+INPUT TYPE: BatchEncoding
+INPUT KEYS: ['input_ids', 'attention_mask']
+INPUT TENSOR SHAPE: (1, 176)
+INPUT TOKEN COUNT: 176
+ANSWER: Quarterly volume rebate for eligible distributors is 2%.
+GENERATED TOKENS: 12
+INFERENCE SECONDS: 0.63
+LLM CALLED: Yes
+
+============================================================
+QUESTION: Where may distributors actively market products?
+RETRIEVED SECTION: Product Launches
+RETRIEVAL SCORE: 5
+INPUT TYPE: BatchEncoding
+INPUT KEYS: ['input_ids', 'attention_mask']
+INPUT TENSOR SHAPE: (1, 143)
+INPUT TOKEN COUNT: 143
+ANSWER: Distributors may actively market products after the authorized announcement.
+GENERATED TOKENS: 13
+INFERENCE SECONDS: 0.24
+LLM CALLED: Yes
+
+============================================================
+QUESTION: What time should employees sleep?
+RETRIEVAL: No sufficiently relevant section
+ANSWER: Not found in handbook.
+LLM CALLED: No
