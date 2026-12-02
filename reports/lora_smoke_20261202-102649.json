@@ -1,0 +1,24 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "device": "mps",
+  "training_examples": 24,
+  "validation_examples": 8,
+  "training_steps": 8,
+  "learning_rate": 0.0002,
+  "lora_rank": 4,
+  "max_sequence_length": 256,
+  "validation_loss_before": 0.7709960546344519,
+  "validation_loss_after": 0.5278624868951738,
+  "training_losses": [
+    0.9666052460670471,
+    0.8046644926071167,
+    0.2149616926908493,
+    1.3722647428512573,
+    0.6946849822998047,
+    0.1883554309606552,
+    1.1425894498825073,
+    0.21705816686153412
+  ],
+  "adapter_directory": "/Users/yangxi/.cache/partner-rag/adapters/20261202-102649",
+  "note": "Small smoke-training experiment. Loss alone does not establish improved answer quality."
+}
