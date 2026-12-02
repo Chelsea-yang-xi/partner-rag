@@ -1,0 +1,52 @@
+{
+  "model": "PyTorch linear binary classifier",
+  "purpose": "Training fundamentals demonstration",
+  "training_examples": 24,
+  "validation_examples": 8,
+  "learning_rate": 0.05,
+  "seed": 42,
+  "features": [
+    "title_matches",
+    "body_matches",
+    "keyword_coverage"
+  ],
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 0.54137,
+      "train_accuracy": 0.5,
+      "validation_accuracy": 0.5
+    },
+    {
+      "epoch": 20,
+      "loss": 0.25087,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0
+    },
+    {
+      "epoch": 40,
+      "loss": 0.12569,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0
+    },
+    {
+      "epoch": 60,
+      "loss": 0.07364,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0
+    },
+    {
+      "epoch": 80,
+      "loss": 0.04957,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0
+    },
+    {
+      "epoch": 100,
+      "loss": 0.03643,
+      "train_accuracy": 1.0,
+      "validation_accuracy": 1.0
+    }
+  ],
+  "note": "Tiny synthetic dataset. Results do not establish generalization or production readiness."
+}

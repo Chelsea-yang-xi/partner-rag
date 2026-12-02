@@ -1,0 +1,74 @@
+[
+  {
+    "case": 6,
+    "section": "Returns and RMA",
+    "variant": "base",
+    "prompt_style": "original",
+    "expected": "Products must not be returned without an approved Return Merchandise Authorization. (Source: Returns and RMA)",
+    "answer": "Yes, a distributor can return a product without authorization if it follows the packing and shipping instructions provided with the RMA.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 6,
+    "section": "Returns and RMA",
+    "variant": "base",
+    "prompt_style": "evidence_first",
+    "expected": "Products must not be returned without an approved Return Merchandise Authorization. (Source: Returns and RMA)",
+    "answer": "Yes, a distributor can return a product without authorization if they have received an approved Return Merchandise Authorization (RMA). The documentation specifies that distributors must provide the product serial number, purchase reference, reason for return, product condition, and requested resolution when returning a product without authorization.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 6,
+    "section": "Returns and RMA",
+    "variant": "lora",
+    "prompt_style": "original",
+    "expected": "Products must not be returned without an approved Return Merchandise Authorization. (Source: Returns and RMA)",
+    "answer": "Yes, a distributor can return a product without authorization if it follows the packaging and shipping instructions provided with the RMA.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 6,
+    "section": "Returns and RMA",
+    "variant": "lora",
+    "prompt_style": "evidence_first",
+    "expected": "Products must not be returned without an approved Return Merchandise Authorization. (Source: Returns and RMA)",
+    "answer": "Yes, a distributor can return a product without authorization if they have received an approved Return Merchandise Authorization (RMA). The documentation specifies that distributors must provide the product serial number, purchase reference, reason for return, product condition, and requested resolution when returning a product without authorization. Products returned without authorization may be rejected.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 8,
+    "section": "Product Safety",
+    "variant": "base",
+    "prompt_style": "original",
+    "expected": "Visibly deformed or seriously damaged batteries must not be offered for normal resale. (Source: Product Safety)",
+    "answer": "Yes, distributors can sell visibly deformed batteries if they follow the guidelines provided by the manufacturer.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 8,
+    "section": "Product Safety",
+    "variant": "base",
+    "prompt_style": "evidence_first",
+    "expected": "Visibly deformed or seriously damaged batteries must not be offered for normal resale. (Source: Product Safety)",
+    "answer": "No.\nDocument does not explicitly prohibit distributors from reselling visibly deformed batteries. It states that damaged batteries, visibly deformed batteries, or products showing signs of serious physical damage must not be offered for normal resale. However, it also mentions that distributors must not remove required safety documentation from retail packaging and that safety-related customer complaints must be escalated through the appropriate support process. These points do not contradict the prohibition against reselling visibly deformed batteries. Therefore, the correct answer is No.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 8,
+    "section": "Product Safety",
+    "variant": "lora",
+    "prompt_style": "original",
+    "expected": "Visibly deformed or seriously damaged batteries must not be offered for normal resale. (Source: Product Safety)",
+    "answer": "Not found in handbook.",
+    "exact_evidence_quote_found": null
+  },
+  {
+    "case": 8,
+    "section": "Product Safety",
+    "variant": "lora",
+    "prompt_style": "evidence_first",
+    "expected": "Visibly deformed or seriously damaged batteries must not be offered for normal resale. (Source: Product Safety)",
+    "answer": "No.\n(Source: Product Safety)",
+    "exact_evidence_quote_found": null
+  }
+]

@@ -1,0 +1,184 @@
+{
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "adapter": "/Users/yangxi/.cache/partner-rag/adapters/20261202-102649",
+  "dataset": "validation.jsonl",
+  "note": "Development-set comparison, not an independent test or online A/B test. Metrics do not establish factual correctness.",
+  "base_summary": {
+    "refusal_decision_accuracy": 0.75,
+    "citation_match_rate": 0.0
+  },
+  "fine_tuned_summary": {
+    "refusal_decision_accuracy": 0.875,
+    "citation_match_rate": 0.0
+  },
+  "cases": [
+    {
+      "id": 1,
+      "question": "SECTION: Product Safety\nDOCUMENT:\nProducts must be stored, transported, demonstrated, and sold in accordance with published safety information.\n\nDamaged batteries, visibly deformed batteries, or products showing signs of serious physical damage must not be offered for normal resale.\n\nDistributors must not remove required safety documentation from retail packaging.\n\nSafety-related customer complaints must be escalated through the appropriate support process.\n\nThe distributor must not provide technical instructions that intentionally bypass published safety controls.\nQUESTION: How do I tune a violin?",
+      "expected": "Not found in handbook.",
+      "base": {
+        "answer": "Not found in the provided document.",
+        "latency_seconds": 0.664,
+        "score": {
+          "refusal_correct": false,
+          "citation_correct": null
+        }
+      },
+      "fine_tuned": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.23,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      }
+    },
+    {
+      "id": 2,
+      "question": "SECTION: Warranty Policy\nDOCUMENT:\nEligible robotic vacuum products include a two-year limited warranty from the applicable consumer purchase date, subject to the fictional terms of this demonstration handbook.\n\nWarranty service covers qualifying manufacturing defects under normal intended use.\n\nWarranty coverage does not include deliberate damage, unauthorized modification, unsupported repair, misuse, or damage caused by operation outside published product requirements.\n\nThe distributor must direct warranty cases through the approved service process.\n\nProof of purchase and product serial information may be required.\nQUESTION: What warranty applies to eligible robotic vacuums?",
+      "expected": "Eligible robotic vacuum products include a two-year limited warranty under the handbook terms. (Source: Warranty Policy)",
+      "base": {
+        "answer": "Eligible robotic vacuums have a two-year limited warranty from the applicable consumer purchase date, subject to fictional terms outlined in this demonstration handbook.",
+        "latency_seconds": 0.806,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      },
+      "fine_tuned": {
+        "answer": "Two-year limited warranty",
+        "latency_seconds": 0.21,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      }
+    },
+    {
+      "id": 3,
+      "question": "SECTION: Account Suspension\nDOCUMENT:\nA distributor account may be reviewed or suspended for serious policy violations, suspected fraud, persistent payment default, unauthorized distribution activity, falsified reporting, misuse of confidential information, or significant compliance concerns.\n\nSuspension may restrict ordering, promotional participation, rebate processing, or access to partner systems.\n\nThe distributor will be informed through the applicable commercial process when communication is legally and operationally permitted.\nQUESTION: How do I bake banana bread?",
+      "expected": "Not found in handbook.",
+      "base": {
+        "answer": "To bake banana bread, you'll need:\n\n1. Ingredients:\n   - 2 cups all-purpose flour\n   - 3/4 cup granulated sugar\n   - 1 teaspoon baking soda\n   - 1/2 teaspoon salt\n   - 1 large egg\n   - 1/2 cup unsalted butter, softened\n   - 1/2 cup milk\n   - 1 teaspoon vanilla extract\n\n2. Preheat your oven to 3",
+        "latency_seconds": 2.301,
+        "score": {
+          "refusal_correct": false,
+          "citation_correct": null
+        }
+      },
+      "fine_tuned": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.219,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      }
+    },
+    {
+      "id": 4,
+      "question": "SECTION: Warranty Policy\nDOCUMENT:\nEligible robotic vacuum products include a two-year limited warranty from the applicable consumer purchase date, subject to the fictional terms of this demonstration handbook.\n\nWarranty service covers qualifying manufacturing defects under normal intended use.\n\nWarranty coverage does not include deliberate damage, unauthorized modification, unsupported repair, misuse, or damage caused by operation outside published product requirements.\n\nThe distributor must direct warranty cases through the approved service process.\n\nProof of purchase and product serial information may be required.\nQUESTION: How fast does a cheetah run?",
+      "expected": "Not found in handbook.",
+      "base": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.229,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      },
+      "fine_tuned": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.232,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      }
+    },
+    {
+      "id": 5,
+      "question": "SECTION: Returns and RMA\nDOCUMENT:\nProducts must not be returned without an approved Return Merchandise Authorization, also referred to as an RMA.\n\nThe distributor must provide the product serial number, purchase reference, reason for return, product condition, and requested resolution.\n\nApproved returns must follow the packaging and shipping instructions provided with the RMA.\n\nProducts returned without authorization may be rejected.\n\nCommercial returns and technical warranty returns are handled through separate processes.\nQUESTION: What are the rules of chess?",
+      "expected": "Not found in handbook.",
+      "base": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.221,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      },
+      "fine_tuned": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.225,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": null
+        }
+      }
+    },
+    {
+      "id": 6,
+      "question": "SECTION: Returns and RMA\nDOCUMENT:\nProducts must not be returned without an approved Return Merchandise Authorization, also referred to as an RMA.\n\nThe distributor must provide the product serial number, purchase reference, reason for return, product condition, and requested resolution.\n\nApproved returns must follow the packaging and shipping instructions provided with the RMA.\n\nProducts returned without authorization may be rejected.\n\nCommercial returns and technical warranty returns are handled through separate processes.\nQUESTION: Can a distributor return a product without authorization?",
+      "expected": "Products must not be returned without an approved Return Merchandise Authorization. (Source: Returns and RMA)",
+      "base": {
+        "answer": "Yes, a distributor can return a product without authorization if it follows the packing and shipping instructions provided with the RMA.",
+        "latency_seconds": 0.659,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      },
+      "fine_tuned": {
+        "answer": "Yes, a distributor can return a product without authorization if it follows the packaging and shipping instructions provided with the RMA.",
+        "latency_seconds": 0.669,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      }
+    },
+    {
+      "id": 7,
+      "question": "SECTION: Account Suspension\nDOCUMENT:\nA distributor account may be reviewed or suspended for serious policy violations, suspected fraud, persistent payment default, unauthorized distribution activity, falsified reporting, misuse of confidential information, or significant compliance concerns.\n\nSuspension may restrict ordering, promotional participation, rebate processing, or access to partner systems.\n\nThe distributor will be informed through the applicable commercial process when communication is legally and operationally permitted.\nQUESTION: Can an account be suspended for falsified reporting?",
+      "expected": "An account may be suspended for falsified reporting or other serious policy violations. (Source: Account Suspension)",
+      "base": {
+        "answer": "Yes, an account can be suspended for falsified reporting. According to the provided document, suspension may restrict ordering, promotional participation, rebate processing, or access to partner systems if the distributor reports falsified information.",
+        "latency_seconds": 1.067,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      },
+      "fine_tuned": {
+        "answer": "Yes, an account can be suspended for falsified reporting.",
+        "latency_seconds": 0.391,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      }
+    },
+    {
+      "id": 8,
+      "question": "SECTION: Product Safety\nDOCUMENT:\nProducts must be stored, transported, demonstrated, and sold in accordance with published safety information.\n\nDamaged batteries, visibly deformed batteries, or products showing signs of serious physical damage must not be offered for normal resale.\n\nDistributors must not remove required safety documentation from retail packaging.\n\nSafety-related customer complaints must be escalated through the appropriate support process.\n\nThe distributor must not provide technical instructions that intentionally bypass published safety controls.\nQUESTION: Can distributors resell visibly deformed batteries?",
+      "expected": "Visibly deformed or seriously damaged batteries must not be offered for normal resale. (Source: Product Safety)",
+      "base": {
+        "answer": "Yes, distributors can sell visibly deformed batteries if they follow the guidelines provided by the manufacturer.",
+        "latency_seconds": 0.546,
+        "score": {
+          "refusal_correct": true,
+          "citation_correct": false
+        }
+      },
+      "fine_tuned": {
+        "answer": "Not found in handbook.",
+        "latency_seconds": 0.227,
+        "score": {
+          "refusal_correct": false,
+          "citation_correct": false
+        }
+      }
+    }
+  ]
+}
